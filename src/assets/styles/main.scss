@@ -1,0 +1,129 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  font: inherit;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+  font-family: sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeSpeed;
+}
+
+:focus {
+  outline: none;
+}
+
+:root {
+  --color-background: #{$color-background};
+  --color-background-soft: #{$color-background-soft};
+  --color-background-mute: #{$color-background-mute};
+  --vt-c-white: #{$vt-c-white};
+  --color-background-white: #{$vt-c-white};
+  --color-white: #{$vt-c-white};
+  --color-border: #{$color-border};
+  --color-border-hover: #{$color-border-hover};
+
+  --color-heading: #{$color-heading};
+  --color-text: #{$color-text};
+
+  --color-primary: #{$color-primary};
+  --color-primary-hover: #{$color-primary-hover};
+
+  --color-star-active: #{$color-star-active};
+  --color-star-inactive: #{$color-star-inactive};
+
+  --color-input-bg: #{$color-input-bg};
+  --color-input-border: #{$color-input-border};
+  --color-input-placeholder: #{$color-input-placeholder};
+  --color-input-text: #{$color-input-text};
+  --color-input-label: #{$color-input-label};
+  --font-family-base: #{$font-family-base};
+  --color-form-title: #{$color-form-title};
+  --color-form-subtitle: #{$color-form-subtitle};
+  --font-size-form-title: #{$font-size-form-title};
+  --line-height-form-title: #{$line-height-form-title};
+  --font-size-label: #{$font-size-label};
+  --line-height-label: #{$line-height-label};
+  --font-size-input: #{$font-size-input};
+  --line-height-input: #{$line-height-input};
+  --input-padding: #{$input-padding};
+  --input-border-radius: #{$input-border-radius};
+  --input-height: #{$input-height};
+  --input-label-gap: #{$input-label-gap};
+  --color-select-active: #{$color-select-active};
+  --color-dropdown-bg: #{$color-dropdown-bg};
+  --color-scrollbar-track: #{$color-scrollbar-track};
+  --color-scrollbar-thumb: #{$color-scrollbar-thumb};
+  --color-chip-active-bg: #{$color-chip-active-bg};
+  --color-chip-active-text: #{$color-chip-active-text};
+  --color-chip-inactive-bg: #{$color-chip-inactive-bg};
+  --color-chip-inactive-text: #{$color-chip-inactive-text};
+  --chip-padding: #{$chip-padding};
+  --chip-border-radius: #{$chip-border-radius};
+  --chip-gap: #{$chip-gap};
+  --color-btn-primary-bg: #{$color-btn-primary-bg};
+  --color-btn-primary-text: #{$color-btn-primary-text};
+  --color-btn-secondary-bg: #{$color-btn-secondary-bg};
+  --color-btn-secondary-border: #{$color-btn-secondary-border};
+  --color-btn-secondary-text: #{$color-btn-secondary-text};
+  --btn-padding: #{$btn-padding};
+  --btn-border-radius: #{$btn-border-radius};
+
+  --section-gap: #{$section-gap};
+  --color-modal-overlay: #{$color-modal-overlay};
+  --color-modal-subtitle: #{$color-modal-subtitle};
+  --color-shadow: #{$color-shadow};
+  --color-shadow-strong: #{$color-shadow-strong};
+  --color-icon-error-main: #{$color-icon-error-main};
+  --color-icon-error-dark: #{$color-icon-error-dark};
+  --color-icon-error-soft: #{$color-icon-error-soft};
+  --color-icon-error-mute: #{$color-icon-error-mute};
+  --color-icon-success-main: #{$color-icon-success-main};
+  --color-icon-success-soft: #{$color-icon-success-soft};
+  --color-icon-success-mute: #{$color-icon-success-mute};
+}
+
+body {
+  color: var(--color-text);
+  background: var(--color-background);
+  transition:
+    color 0.5s,
+    background-color 0.5s;
+}
+

@@ -1,0 +1,87 @@
+$vt-c-white: #ffffff;
+$vt-c-white-soft: #f8f8f8;
+$vt-c-white-mute: #f2f2f2;
+
+$vt-c-indigo: #2c3e50;
+
+$vt-c-divider-light-1: rgba(60, 60, 60, 0.29);
+$vt-c-divider-light-2: rgba(60, 60, 60, 0.12);
+
+$vt-c-text-light-1: $vt-c-indigo;
+$vt-c-text-light-2: rgba(60, 60, 60, 0.66);
+
+$color-background: #d9dbe9;
+$color-background-soft: $vt-c-white-soft;
+$color-background-mute: $vt-c-white-mute;
+
+$color-border: $vt-c-divider-light-2;
+$color-border-hover: $vt-c-divider-light-1;
+
+$color-heading: $vt-c-text-light-1;
+$color-text: $vt-c-text-light-1;
+
+$color-primary: hsla(160, 100%, 37%, 1);
+$color-primary-hover: hsla(160, 100%, 37%, 0.2);
+
+$color-star-active: #ffe01a;
+$color-star-inactive: #8b8fa3;
+
+$font-family-base: 'DM Sans', sans-serif;
+$color-form-title: #1f2937;
+$color-form-subtitle: #6f6c90;
+$font-size-form-title: 34px;
+$line-height-form-title: 46px;
+$font-size-label: 14px;
+$line-height-label: 20px;
+$font-size-input: 16px;
+$line-height-input: 28px;
+
+$color-input-bg: #f7f7fb;
+$color-input-border: $vt-c-divider-light-2;
+$color-input-placeholder: #a0a3bd;
+$color-input-text: #170f49;
+$color-input-label: #6f6c90;
+
+$input-padding: 14px 16px;
+$input-border-radius: 8px;
+$input-height: 56px;
+$input-label-gap: 8px;
+
+$color-select-active: #4a3aff;
+$color-dropdown-bg: #ffffff;
+$color-scrollbar-track: #f2f2f2;
+$color-scrollbar-thumb: #c4c4c4;
+
+$color-chip-active-bg: #6f6c90;
+$color-chip-active-text: #ffffff;
+$color-chip-inactive-bg: #eff0f6;
+$color-chip-inactive-text: #170f49;
+$chip-padding: 5px 16px;
+$chip-border-radius: 100px;
+$chip-gap: 16px;
+
+$color-btn-primary-bg: #4a3aff;
+$color-btn-primary-text: #ffffff;
+$color-btn-secondary-bg: #ffffff;
+$color-btn-secondary-border: #4a3aff;
+$color-btn-secondary-text: #4a3aff;
+$btn-padding: 14px 44px;
+$btn-border-radius: 8px;
+
+$section-gap: 160px;
+
+$color-modal-overlay: rgba(217, 219, 233, 0.8);
+$color-modal-subtitle: #4b5563;
+$color-shadow: rgba(0, 0, 0, 0.12);
+$color-shadow-strong: rgba(0, 0, 0, 0.15);
+
+$color-icon-error-main: #fd2727;
+$color-icon-error-dark: #d26565;
+$color-icon-error-soft: #eebcbc;
+$color-icon-error-mute: #f3c7c7;
+$color-icon-success-main: #4a3aff;
+$color-icon-success-soft: #9e96ff;
+$color-icon-success-mute: #dedbff;
+
+$breakpoint-desktop-min: 768px;
+$breakpoint-mobile-max: 767px;
